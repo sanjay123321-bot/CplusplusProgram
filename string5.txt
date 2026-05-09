@@ -1,0 +1,33 @@
+#include <iostream>  
+#include <string>  
+using namespace std; 
+int main() {  
+    // Accessing C-Style Strings  
+    char cstr[] = "Nipstec";  
+    char *ptr = cstr;  
+    cout << "C-Style String Access:\n";  
+    cout << "Using array indexing: " << cstr[0] << "\n"; // Output: H  
+    cout << "Using pointer: " << *ptr << "\n";          // Output: H  
+    cout << "Using pointer arithmetic: " << *(cstr + 1) << "\n"; // Output: e  
+    cout << "Using loop traversal: ";  
+    for (int i = 0; cstr[i] != '\0'; i++) {  
+        cout << cstr[i];  
+    }  
+    cout << "\n";  
+    // Accessing std::string  
+    string str = "Sanjay";  
+    cout << "\nstd::string Access:\n";  
+    cout << "Using [] operator: " << str[1] << "\n";    // Output: e  
+    cout << "Using iterators: ";  
+    for (string::iterator it = str.begin(); it != str.end(); ++it) {  
+        cout << *it;  
+    }  
+cout << "\n";  
+    cout << "Using range-based for loop: ";  
+    for (char ch : str) {  
+        cout << ch;  
+    }  
+    cout << "\n";  
+    cout << "Using .c_str(): " << str.c_str() << "\n";  
+    return 0;  
+}  

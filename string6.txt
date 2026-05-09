@@ -1,0 +1,19 @@
+#include <iostream>  
+#include <string>  
+using namespace std; 
+int main()
+ {  
+    // (a) Updating C-Style String  
+    char cstr[] = "Hello";  // C-style string (character array)  
+    cstr[0] = 'M';          // Modifying the first character  
+    cout << "Updated C-Style String: " << cstr <<endl;   
+    // (b) Updating std::string  
+    string str = "Hello"; // Declare a std::string variable  
+    // Using index operator []  
+    str[0] = 'M';   
+    cout << "After modifying using []: " << str << endl;   
+    // Using .at() method (safe version of indexing)  
+    str.at(1) = 'a';   
+    cout << "After modifying using at(): " << str <<endl;   
+    return 0;  
+}

@@ -1,0 +1,14 @@
+#include <iostream>  
+#include <string>  
+using namespace std; 
+int main()
+ {  
+    // Initialize a string  
+    string str = "Nipstec";  
+    // Using .append() to add a word at the end  
+    str.append("Limited");   
+    cout << "After append(): " << str <<endl;   
+    // Using += operator to add more text  
+    str += "!!!";    
+    cout << "After += operator: " << str << endl;   
+ }

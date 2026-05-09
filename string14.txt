@@ -1,0 +1,27 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string str;
+    int vowels = 0, consonants = 0;
+
+    cout << "Enter a string: ";
+    getline(cin, str);   // Accepts full string including spaces
+
+    for (int i = 0; i < str.length(); i++) {
+        char ch = tolower(str[i]);  // Convert to lowercase
+
+        if (ch >= 'a' && ch <= 'z') {  // Check alphabet
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
+                vowels++;
+            else
+                consonants++;
+        }
+    }
+
+    cout << "Total Vowels: " << vowels << endl;
+    cout << "Total Consonants: " << consonants << endl;
+
+    return 0;
+}

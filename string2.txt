@@ -1,0 +1,25 @@
+  
+#include <iostream>  
+#include <string>  
+using namespace std;  
+int main() {  
+    // (a) Initializing C-Style Strings  
+    char str1[] = "Hello";    
+    char str2[6] = {'H', 'e', 'l', 'l', 'o', '\0'};    
+    char str3[10] = "Hello";    
+    cout << "C-Style Strings:" << endl;  
+    cout << "str1: " << str1 << endl;  
+    cout << "str2: " << str2 << endl;  
+    cout << "str3: " << str3 << endl;  
+    // (b) Initializing std::string  
+    string s1 = "Hello";    
+    string s2("World");    
+    string s3(5, 'A');  // Creates "AAAAA"  
+    string s4 = s1 + " " + s2;  // Concatenation of s1 and s2  
+    cout << "\nstd::string Initialization:" << std::endl;  
+    cout << "s1: " << s1 << endl;  
+    cout << "s2: " << s2 << endl;  
+    cout << "s3: " << s3 << endl;  
+    cout << "s4: " << s4 << endl;  
+    return 0;  
+}  

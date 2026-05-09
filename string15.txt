@@ -1,0 +1,17 @@
+//wap to accept string and print next  character print example hello print ifmmp
+#include <iostream>  
+#include <string>  
+using namespace std;
+int main() //main function  
+{  
+    string text;  
+    cout << "Enter a word: ";  
+    cin >> text;  
+ for (char& ch : text)  
+    {  
+        ch = ch + 1;   
+        // Incrementing each character  
+    }  
+    cout << "Modified text: " << text << endl; //print output  
+    return 0;  
+}  

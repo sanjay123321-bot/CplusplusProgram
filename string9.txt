@@ -1,0 +1,19 @@
+#include <iostream>    
+#include <cstring>    
+using namespace std;    
+int main()    
+{    
+    char fname[25], lname[25];    
+    cout << "Enter the first name: ";    
+    cin.getline(fname, 25);    
+    cout << "Enter the last name: ";    
+     cin.getline(lname, 25);    
+    strcat(fname, lname);     
+    cout << "full name = " << fname << endl;    
+    cout << "last name= " << lname<<endl; 
+    strcpy(fname, lname);    
+    cout << "Key = "<< fname << endl;    
+    cout << "Buffer = "<< lname<<endl; 
+    cout << "Length of String = " << strlen(fname)<<endl;      
+    return 0;    
+}   

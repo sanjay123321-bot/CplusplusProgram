@@ -1,0 +1,16 @@
+#include<iostream>  
+using namespace std;  
+int main()  
+{  
+    char str[] = "Nipstec"; 
+    cout << str[0]<<endl;  
+    cout<<str[5]<<endl; 
+     char *ptr =str;   
+  cout << *ptr<<endl;
+
+ string Name = "sanjay";  
+
+cout << Name.at(3)<<endl;  
+cout << Name.front()<<endl; // First character   
+cout << Name.back()<<endl; 
+}
